@@ -19,6 +19,7 @@ translation_url: /ch/services/
 - IEEE Network (2025)
 - Information Sciences (INS 2026)
 - Knowledge-Based Systems (KBS 2026)
+- Pattern Recognition (PR 2026)
 - Expert Systems with Applications (ESWA 2026)
 - Applied Soft Computing (ASOC 2026)
 - Neurocomputing (NEUCOM 2026)
@@ -33,6 +34,7 @@ translation_url: /ch/services/
 
 - Chinese Journal of Computers (<< 计算机学报 >> 2025/2026)
 - Computer Engineering (<< 计算机工程 >> 2025/2026)
+<br>
 
 ---
 ## Assist Team Review
@@ -40,7 +42,6 @@ translation_url: /ch/services/
 - NeurIPS (2025)
 - IJCAI (2025)
 - ASE (2025)
-- Pattern Recognition (PR 2025)
 <br>
 
 ---
